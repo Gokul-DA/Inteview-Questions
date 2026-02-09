@@ -1,6 +1,6 @@
 package gokul.workingArea.model;
 
-import gokul.August.aug3.Student;
+import gokul.year2023.August.aug3.Student;
 
 public class TestingEquals {
     Student student1;

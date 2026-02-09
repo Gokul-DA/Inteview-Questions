@@ -1,0 +1,131 @@
+==========================================
+Java 8
+Lambda Expressions
+Functional Interfaces
+Stream API
+Default & Static Methods in Interfaces
+Optional
+New Date & Time API (java.time)
+Nashorn JavaScript Engine
+Method References
+CompletableFuture
+
+Java 9
+Java Platform Module System (JPMS)
+JShell (REPL)
+Factory Methods for Collections
+Stream API Enhancements
+Private Methods in Interfaces
+Multi-release JARs
+
+Java 10
+Local Variable Type Inference (var)
+Unmodifiable Collections Enhancements
+Application Class-Data Sharing
+
+Java 11 (LTS)
+HTTP Client (Standard)
+var in Lambda Parameters
+New String Methods
+New File Methods
+Removal of Java EE & CORBA Modules
+
+Java 12
+Switch Expressions (Preview)
+JVM Constants API
+
+Java 13
+Switch Expressions (2nd Preview)
+Text Blocks (Preview)
+
+Java 14
+Switch Expressions (Standard)
+Text Blocks (2nd Preview)
+Records (Preview)
+Pattern Matching for instanceof (Preview)
+
+Java 15
+Text Blocks (Standard)
+Sealed Classes (Preview)
+Hidden Classes
+Records (2nd Preview)
+
+Java 16
+Records (Standard)
+Pattern Matching for instanceof (Standard)
+Sealed Classes (2nd Preview)
+
+Java 17 (LTS)
+Sealed Classes (Standard)
+Pattern Matching for switch (Preview)
+Enhanced Pseudo-Random Number Generators
+
+Java 18
+Simple Web Server
+UTF-8 by Default
+Code Snippets in JavaDoc
+
+Java 19
+Virtual Threads (Preview)
+Pattern Matching for switch (2nd Preview)
+Structured Concurrency (Preview)
+
+Java 20
+Virtual Threads (2nd Preview)
+Pattern Matching for switch (4th Preview)
+Scoped Values (Preview)
+
+Java 21 (LTS)
+Virtual Threads (Standard)
+Pattern Matching for switch (Standard)
+Sequenced Collections
+Record Patterns (Standard)
+String Templates (Preview)
+Scoped Values (Standard)
+
+==================================================
+MICROSERVICES
+
+1. What is a Microservice?
+2. Advantages of Microservices over Monolithic architecture
+3. Disadvantages of Microservice architecture
+4. When should you not use Microservices?
+5. Design principles of Microservices
+6. What is the 12-Factor methodology?
+7. Why are Microservices stateless?
+8. Why Spring Boot + Spring Cloud for Microservices?
+9. Should multiple Microservices share a database? Why / Why not?
+10. What is Distributed Tracing and why is it needed?
+11. How is Distributed Tracing implemented?
+12. How do Microservices communicate internally and externally?
+13. Which Microservice design patterns have you used and why?
+14. Database design patterns in Microservices
+15. What is the SAGA pattern?
+16. Explain CQRS
+17. Best patterns for read-heavy vs write-heavy systems
+18. Choreography vs Orchestration
+19. Fault tolerance mechanisms in Spring Microservices
+20. Circuit Breaker pattern with real examples
+21. Spring Boot annotations for Circuit Breaker
+22 Libraries used for Circuit Breaker implementation
+23. How to call methods asynchronously in Spring
+24. How to call another Microservice asynchronously
+25. Communication styles between Microservices
+26. How to restrict one Microservice from calling another
+27. How to securely store credentials in Spring Boot Microservices
+28. What is Service Discovery and why is it required?
+29. How do you handle configuration management in Microservices?
+30. How do you version Microservice APIs without breaking clients?
+==================================================
+Explain OOPS:
+covariance vs contravariance java
+how to implement a singleton class, immutable class
+stringbuilder vs stringbuffer in java
+hibernate vs data jpa.
+
+async in java
+AOP in SpringBoot
+JP vs ProceedingJP
+
+
+

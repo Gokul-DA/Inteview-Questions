@@ -1,0 +1,67 @@
+Java Interview Rapid-Fire – 60 One-Liners (Questions + Answers)Core Java – Keywords, Classes, Interfaces
+Can an abstract class be final? — No
+Can an abstract class have static methods? — Yes
+Can an abstract class have private methods? — Yes
+Can an abstract class have a constructor? — Yes
+Can an abstract class contain non-abstract methods? — Yes
+Can an interface have instance variables? — No (only public static final)
+Can an interface have default methods? — Yes
+Can an interface have private methods? — Yes
+Can an interface extend another interface? — Yes
+Can an interface implement another interface? — No
+Can a method be both static and abstract? — No
+Can a method be both final and abstract? — No
+Can a constructor be private? — Yes
+Can a constructor be static? — No
+Can a constructor be final? — No
+Can a class be both abstract and static? — Yes (nested class)
+Can an inner class be static? — Yes
+Can a top-level class be private? — No
+Can a top-level class be protected? — No
+Can a class extend multiple classes? — No
+Can a class implement multiple interfaces? — Yes
+Can an interface extend multiple interfaces? — Yes
+Can this be used in a static method? — No
+Can super be used in a static method? — No
+Can we override a static method? — No (method hiding only)
+Can we overload a static method? — Yes
+Can we override a final method? — No
+Can we overload a final method? — Yes
+Can we widen access modifier while overriding? — Yes
+Can an overridden method throw broader checked exception? — No
+
+Tricky Override & Exceptions
+Can a child override and throw broader checked exception? — No
+Can a child override and throw narrower checked exception? — Yes
+Can a child override and throw unchecked exception? — Yes
+Can overridden method reduce access level? — No
+Can overridden method increase access level? — Yes
+Can a static method be overridden? — No
+Can a private method be overridden? — No
+Can a final method be overridden? — No
+Can return type be covariant while overriding? — Yes
+Can a constructor be overridden? — No
+
+Java 8+ Traps
+Can an interface have a static method? — Yes
+Can an interface static method be overridden? — No
+Can a default method be overridden? — Yes
+If two interfaces have same default method, is override mandatory? — Yes
+Can a lambda expression throw checked exceptions? — Yes
+Can Optional hold null? — No
+Is Optional.of(null) valid? — No
+Can streams be reused once consumed? — No
+Is forEach() a terminal operation? — Yes
+Is peek() a terminal operation? — No
+
+Compile-time vs Runtime
+Overloaded method resolution — Compile-time
+Overridden method resolution — Runtime
+Method hiding resolution — Compile-time
+ClassNotFoundException — Runtime
+NullPointerException — Runtime
+Lambda syntax error — Compile-time
+Stream without terminal operation error — Runtime
+Wrong parent-to-child casting — Runtime
+Accessing private method from another class — Compile-time
+Duplicate method signature in same class — Compile-time
