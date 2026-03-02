@@ -1,0 +1,17 @@
+==================== RESTFUL API REFERENCES ==============================
+:
+Fireship - RESTful APIs in 100 Second - https://www.youtube.com/watch?v=-MTSQjw5DrM
+Caleb Curry - API Design and Architecture - Backend Engineering Intro (1 Hour) - https://www.youtube.com/watch?v=XvFmUE-36Kc
+ByteByteGo - Good APIs Vs Bad APIs: 7 Tips for API Design - https://www.youtube.com/watch?v=_gQaygjm_hg
+
+
+====================MultiThreading REFERENCES ==============================
+
+Concept && Coding - by Shrayansh - Thread Pools in Java | ThreadPoolExecutor Framework | Multithreading Part6 - https://www.youtube.com/watch?v=ZUWs2U71vvk
+Riddhi Dutta - Java Concurrency & Multithreading Complete Course in 2 Hours | Zero to Hero - https://www.youtube.com/watch?v=WldMTtUWqTg
+
+
+==================== System Design ==============================
+
+Software Developer Diaries - Backpressure in Software Development simply explained - https://www.youtube.com/watch?v=3DTSIlj72Qs
+Piyush Garg - CQRS System Design Pattern - https://www.youtube.com/watch?v=vNplj9LwQSw
